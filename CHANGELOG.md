@@ -15,6 +15,9 @@
   ([\#5942](https://github.com/cometbft/cometbft/pull/5942))
 - `[consensus]` skip validation of the stored tip block replayed in the handshake
   ([\#94](https://github.com/crypto-org-chain/cometbft/pull/94))
+- `[types/time]` backport upstream security and bug fixes, including
+  GHSA-xhmq-g59g-c4cv (WeightedMedian strict majority) (state-breaking)
+  ([\#100](https://github.com/crypto-org-chain/cometbft/pull/100))
 
 ### IMPROVEMENTS
 
