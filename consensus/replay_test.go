@@ -1540,7 +1540,7 @@ func medianTimeCountingNil(t *testing.T, commit *types.Commit, vals *types.Valid
 		}
 		counted.Signatures[i] = commitSig
 	}
-	medianTime, err := sm.MedianTime(&counted, vals)
+	medianTime, err := sm.MedianTimeLegacy(&counted, vals)
 	require.NoError(t, err)
 	return medianTime
 }
